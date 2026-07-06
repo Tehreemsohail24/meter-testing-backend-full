@@ -1,0 +1,25 @@
+{
+    "name": "mnt/meter-testing-api",
+    "description": "MNT (Meter Testing) field inspection REST API - vanilla PHP + MySQL backend for Railway deployment",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "files": [
+            "config/database.php"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "scripts": {
+        "start": "php -S 0.0.0.0:$PORT -t ."
+    }
+}
